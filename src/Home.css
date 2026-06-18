@@ -1,0 +1,117 @@
+/* =============================================
+   Home.css
+   ============================================= */
+
+.home {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.home__glow {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 400px;
+    background: radial-gradient(ellipse at center, rgba(109, 40, 217, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+    filter: blur(40px);
+}
+
+/* ── Hero ── */
+.home__content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;   /* children flush-left to each other */
+    text-align: left;
+    padding: 120px 24px 80px;
+    width: fit-content;        /* box shrinks to fit its widest child */
+    max-width: 1100px;         /* safety cap on very wide screens */
+    margin: 0 auto;            /* centers that shrink-wrapped box on the page */
+}
+
+.home__greeting {
+    font-size: 1rem;
+    color: #3b1f6e;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.home__name {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.0;
+    color: #1e1035;
+    margin-bottom: 12px;
+}
+
+.home__title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+    font-weight: 700;
+    color: #3b1f6e;
+    margin-bottom: 24px;
+}
+
+.home__title-accent {
+    color: #6d28d9;
+}
+
+.home__bio {
+    font-size: 1.05rem;
+    color: #3b1f6e;
+    max-width: 520px;
+    line-height: 1.75;
+    margin-bottom: 40px;
+}
+
+.home__actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* ── Buttons ── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+    border: 1px solid transparent;
+    text-decoration: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn--primary {
+    background: #6d28d9;
+    color: #fff;
+}
+
+.btn--primary:hover {
+    background: #5b21b6;
+}
+
+.btn--ghost {
+    background: rgba(255, 255, 255, 0.2);
+    color: #1e1035;
+    border-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(6px);
+}
+
+.btn--ghost:hover {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: #ffffff;
+}

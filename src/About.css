@@ -1,0 +1,182 @@
+/* =============================================
+   About.css — Two-column layout (bio left, cards right)
+   ============================================= */
+
+.about__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+/* ── LEFT: Text ── */
+.about__text .section-title {
+    margin-bottom: 24px;
+}
+
+.about__para {
+    color: var(--color-muted);
+    margin-bottom: 16px;
+    line-height: 1.8;
+}
+
+.about__meta {
+    list-style: none;
+    margin: 28px 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.about__meta li {
+    font-size: 0.9rem;
+    color: var(--color-muted);
+    display: flex;
+    gap: 12px;
+}
+
+.about__meta li span {
+    min-width: 90px;
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+/* ── RIGHT: Education + Achievements ── */
+.about__right {
+    display: flex;
+    flex-direction: column;
+}
+
+.about__section-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--color-muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+/* Education card */
+.about__edu-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 20px 20px;
+}
+
+.about__edu-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--color-accent);
+}
+
+.about__edu-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.about__edu-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--color-accent);
+    text-transform: uppercase;
+}
+
+.about__edu-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.about__edu-college {
+    font-size: 0.82rem;
+    color: var(--color-muted);
+    margin: 0;
+}
+
+.about__edu-year {
+    font-size: 0.8rem;
+    color: var(--color-muted);
+    margin: 2px 0 0;
+}
+
+/* Achievements grid */
+.about__achieve-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.about__achieve-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.about__achieve-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-accent);
+}
+
+.achieve-icon--react {
+    color: #61dafb;
+}
+
+.achieve-icon--data {
+    color: #f59e0b;
+}
+
+.achieve-icon--star {
+    color: #f59e0b;
+}
+
+.about__achieve-title {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.about__achieve-sub {
+    font-size: 0.78rem;
+    color: var(--color-muted);
+    margin: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+    .about__grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about__achieve-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,119 @@
+.projects__heading {
+    margin-bottom: 40px;
+}
+
+.projects__list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-item {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 14px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.project-item__header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 28px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.2s;
+}
+
+.project-item__header:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.project-item__header--open {
+    background: rgba(109, 40, 217, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.project-item__title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1e1035;
+}
+
+.project-item__arrow {
+    font-size: 0.75rem;
+    color: #6d28d9;
+    transition: transform 0.2s;
+}
+
+.project-item__body {
+    padding: 20px 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.project-item__desc {
+    font-size: 0.9rem;
+    color: #3b1f6e;
+    line-height: 1.8;
+}
+
+.project-item__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-item__tag {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 99px;
+    background: rgba(109, 40, 217, 0.12);
+    color: #6d28d9;
+    border: 1px solid rgba(109, 40, 217, 0.3);
+}
+
+@media (max-width: 768px) {
+    .project-item__header {
+        padding: 16px 20px;
+    }
+
+    .project-item__body {
+        padding: 16px 20px 20px;
+    }
+}
+
+.project-item__features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.project-item__features li {
+    font-size: 0.85rem;
+    color: #3b1f6e;
+    line-height: 1.6;
+}
