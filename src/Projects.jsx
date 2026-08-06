@@ -38,20 +38,21 @@ const projects = [
         tags: ['Angular', 'Spring Boot', 'REST API', 'MySQL', 'Postman'],
     },
     {
-        title: 'Smart Healthcare Appointment Platform',
+        title: 'Placement Tracker – Campus Placement Management System',
         description:
-            'Smart Healthcare Appointment Platform is a full-stack clinical management solution that empowers healthcare institutions to manage patient appointments efficiently and securely. The application is architected with a Spring Boot REST backend secured by JWT and Spring Security, paired with a modular React.js frontend featuring role-based protected routing. Supporting Admin, Patient, and Guest roles with dedicated dashboards and workflows, the platform enables end-to-end appointment lifecycle management — from patient registration and secure login to booking, tracking, and administrative oversight — all wrapped in a clean, responsive, and modern user interface.',
+            'Placement Tracker is a full-stack web application designed to simplify and automate the campus placement process. Built with a React.js frontend and a Spring Boot backend, the system provides a secure and user-friendly platform for managing placement activities. It supports Placement Officer, Student, and Teacher roles with role-based authentication, enabling efficient management of placement opportunities, student applications, and resume upload.',
         features: [
-            '✅ Secure login and registration with token based authentication',
-            '✅ Three role based access levels with dedicated dashboards',
-            '✅ Patients can book, view and manage their appointments',
-            '✅ Admins can oversee and control all users and appointments',
-            '✅ Secure and scalable backend with protected API endpoints',
-            '✅ Seamless communication between frontend and backend',
-            '✅ Clean and responsive UI with role specific navigation',
-            '✅ Persistent and secure database storage for all records',
+            '✅ JWT-based Secure Login & Authentication',
+            '✅ Role-Based Access (Placement Officer, Student & Teacher)',
+            '✅ Student Verification using Roll Number & University PRN',
+            '✅ Placement Opportunity Management',
+            '✅ Department-wise Eligibility Checking',
+            '✅ Online Job Applications & Status Tracking',
+            '✅ Resume Upload',
+            '✅ Responsive Dashboard with Secure REST APIs',
         ],
-        tags: ['React.js', 'Java ', 'Spring Boot', 'MySQL '],
+        tags: ['React.js', 'React Router DOM', 'Axios', 'HTML', 'CSS', 'JavaScript', 'Spring Boot', 'Spring Security(JWT)', 'Spring Data JPA', 'RESTful APIs', 'MySQL'],
+
     },
 
 ];

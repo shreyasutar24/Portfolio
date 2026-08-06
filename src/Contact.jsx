@@ -82,7 +82,7 @@ function Contact() {
                             "I am eager to contribute, learn, and grow as a full stack developer in a collaborative team."
                         </blockquote>
 
-                        <a href="/Shreya_Sutar_Resume.pdf" download className="btn btn--download">
+                        <a href="/Shreya Sutar Final Resume.pdf" download className="btn btn--download">
                             ⬇ Download Resume
                         </a>
                     </div>
